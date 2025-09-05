@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Răzvan 👋  
 
-<!--
-**RazvanPelinari/RazvanPelinari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Junior Web Developer | Galați, Romania  
 
-Here are some ideas to get you started:
+I’m passionate about creating clean, responsive, and user-friendly web applications.  
+I work primarily with **JavaScript, React.js, and Tailwind CSS**, and I enjoy turning ideas into functional digital solutions.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔧 Skills
+- **Frontend:** HTML, CSS, JavaScript (ES6+), React.js, Tailwind CSS  
+- **Tools:** Git, GitHub, Vite, Netlify  
+- **Currently learning:** TypeScript & Next.js  
+
+---
+
+## 📂 Projects
+- 🛍️ [Kultur Clothing Store](https://kulturclothing.netlify.app) – Modern e-commerce UI with React & Tailwind  
+- 🎮 [Villa Otto](https://villaotto.netlify.app) - Personal business landing page
+- 🌐 [Portfolio Website](https://razvanpelinari.netlify.app) – My personal developer portfolio  
+
+---
+
+## 📫 Contact
+- 📧 **Email:** razvan.pelinari@gmail.com  
+- 💼 **LinkedIn:** [linkedin.com/in/razvan-pelinari](https://www.linkedin.com/in/razvan-pelinari-454445381/)  
+- 🌐 **Portfolio:** [razvanpelinari.netlify.app](https://razvanpelinari.netlify.app)  
+
+---
+
+⭐️ Open to junior web developer opportunities and collaborations.  
