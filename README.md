@@ -22,7 +22,7 @@ I work primarily with **JavaScript, React.js, and Tailwind CSS**, and I enjoy tu
 ---
 
 ## 📫 Contact
-- 📧 **Email:** razvan.pelinari@gmail.com  
+- 📧 **Email:** razvanpelinari@gmail.com  
 - 💼 **LinkedIn:** [linkedin.com/in/razvan-pelinari](https://www.linkedin.com/in/razvan-pelinari-454445381/)  
 - 🌐 **Portfolio:** [razvanpelinari.netlify.app](https://razvanpelinari.netlify.app)  
 
